@@ -8,11 +8,6 @@ b. Screenshot of the GitHub repository
 c. Screen shots of code and Data analysis tasks 
 https://github.com/saiprasanna59/KDM
 
-d. ICP description what was the task you were performing.
- 
-
-e. Challenges that you faced.
-
 
 f. Screen shots that show the successful execution of each required step of your code.
 (https://user-images.githubusercontent.com/78043893/106550438-bb1ebf00-64d8-11eb-8980-ce315061cb97.png)
@@ -25,6 +20,8 @@ f. Screen shots that show the successful execution of each required step of your
 
 
 h. Video link (YouTube or any other publicly available videoplatform) .Include the video (url of your YouTube video) of all the tasks that you have performed in the wiki page.
+
+https://drive.google.com/drive/folders/15q6ielvx5vz0gGnMre7aM5O0mqiWnay
 
 
 
