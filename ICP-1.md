@@ -10,11 +10,11 @@ d. ICP description what was the task you were performing.
  
 e. Challenges that you faced.
 f. Screen shots that show the successful execution of each required step of your code.
+  https://user-images.githubusercontent.com/78043893/107155867-82e80800-6940-11eb-89e1-4ec195873098.png
+  https://user-images.githubusercontent.com/78043893/107155869-84b1cb80-6940-11eb-9b0c-14103b6625a9.png
+  https://user-images.githubusercontent.com/78043893/107155870-85e2f880-6940-11eb-88e1-113ece24f004.png
 
-g. Output file link if applicable.
 
-h. Video link (YouTube or any other publicly available video platform) .Include the video (url of your YouTube video) of all the tasks that you have performed in the wiki page.
+g. Video link (YouTube or any other publicly available video platform) .Include the video (url of your YouTube video) of all the tasks that you have performed in the wiki page.
+   https://drive.google.com/drive/folders/1C8_WzvFndZTDKfVHEaSj7YRg-DVlUqml
 
-i. Any inside about the data or the ICP in general
-
-j. Upload the GitHub, Wiki, and video link on canvas feedback form.k.Complete the rest of the Feedback form. 
