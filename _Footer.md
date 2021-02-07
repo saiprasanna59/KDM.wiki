@@ -1,8 +1,10 @@
 a. What you learned in the ICP
-   Create the Github repositoryand create ICP folder and source code folder.
-b. Screenshot of the GitHub repository 
-   
+   I have learned in this icp how to Create the Github repository, how to use google colab and how to run programs in google colab
+b. Screenshot of the GitHub repository  
+  (https://user-images.githubusercontent.com/78043893/107140590-a4b5a080-68e8-11eb-9978-b5ca3f907f30.png)
+
 c. Screen shots of code and Data analysis tasks 
+   
 d. ICP description what was the task you were performing. 
 e. Challenges that you faced.
 f. Screen shots that show the successful execution of each required step of your code.
