@@ -1,7 +1,7 @@
 a. What you learned in the ICP
    Create the Github repositoryand create ICP folder and source code folder.
 b. Screenshot of the GitHub repository 
-    
+   
 c. Screen shots of code and Data analysis tasks 
 d. ICP description what was the task you were performing. 
 e. Challenges that you faced.
