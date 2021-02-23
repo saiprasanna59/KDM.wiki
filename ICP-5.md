@@ -11,7 +11,7 @@ Find out the top 10 TF-IDF words from the articles, TF-IDF words for the lemmati
 Next simple spark program to read a dataset and  the W2V similar words
 
 c. Design/ implementation (include screenshots with explanations)
-<img src="https://github.com/saiprasanna59/KDM/blob/main/ICP5/Source%20code/KDM_ICP5_(1)_(2).ipyn" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/78043893/108805278-5ef20c80-7565-11eb-9f35-d854757a1498.png" alt="alt text" width="700" height="350">
 
 
 
