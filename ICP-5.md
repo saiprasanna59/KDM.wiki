@@ -31,19 +31,13 @@ c. Design/ implementation (include screenshots with explanations)
 <img src="https://user-images.githubusercontent.com/78043893/108805332-7630fa00-7565-11eb-8330-6e754d150181.png" alt="alt text" width="700" height="350">
 <img src="https://user-images.githubusercontent.com/78043893/108805335-77622700-7565-11eb-81c0-3efd2d7756e5.png" alt="alt text" width="700" height="350">
 
-
-
-
-
-
-
-
-
-
-
-
 d. Video link 
+https://drive.google.com/drive/folders/1-saq3z3WaA3LbM6jg8Itw9YsfsRmbuf7
+
 e. Conclusion 
-  In this icp
+  In this icp I performed five separate text files containing text data, top 10 TF-IDF words
 i. What you have learned from the ICP
+  In this icp, I learned TF-IDF words for lemmatization and n-gram based 
+  and simple spark program try without nlp try with lemmatization and n-gram
 ii. What the challenge you have faced
+ I faced some challenges regarding code.
