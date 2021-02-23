@@ -9,7 +9,11 @@ b. Objective
  file with open("/content/articles/news1.txt","r+") as
 Find out the top 10 TF-IDF words from the articles, TF-IDF words for the lemmatized input and n-gram based input.
 Next simple spark program to read a dataset and  the W2V similar words
+
 c. Design/ implementation (include screenshots with explanations)
+"<img src="(https://user-images.githubusercontent.com/78043893/108804151-138a2f00-7562-11eb-833b-de1f8b8ef384.png)" alt="alt text" width="700" height="350">
+
+
 
 d. Video link 
 e. Conclusion 
