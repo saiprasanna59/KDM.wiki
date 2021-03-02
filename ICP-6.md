@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/78043893/109598616-3925b400-7adf-11eb-93f1-529bf6aa7846.png)a. Description about the ICP
+ a. Description about the ICP
    In this ICP, Run the source code 7 times with coherence value and change their values with 3 hyper parameters. Here I found the similarity of the first review with topics and Visualizing topics.
 b. Objective 
   The main objective of this ICP is to find the output while changing with 3 hyper parameters and coherence values and visualizing the topics 
@@ -102,7 +102,7 @@ e. in your opinion, for each of these 3 hyperparameters what is the best value a
    I can took the LDA no-below=4, no-above=0.7
    LDA model=num-topics=3, passes=10,eat=0.42 this are vales I taken.
    The visualization not merged. 
-   
+   ![](https://user-images.githubusercontent.com/78043893/109598616-3925b400-7adf-11eb-93f1-529bf6aa7846.png)
    
 i. What you have learned from the ICP
    Topic modeling, Hyperparameters, coherence scores, pylda
