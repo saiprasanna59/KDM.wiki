@@ -3,7 +3,20 @@ a. Description about the ICP
 b. Objective 
   The main objective of this ICP is to find the output while changing with 3 hyper parameters and coherence values and visualizing the topics 
 c. Design/ implementation (include screenshots with explanations)
- 
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
+  <img src="" alt="alt text" width="700" height="350">
 d. Video link 
 e. Conclusion 
 i. What you have learned from the ICP
