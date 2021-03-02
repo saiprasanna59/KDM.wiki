@@ -100,11 +100,11 @@ d. Video link
 e. in your opinion, for each of these 3 hyperparameters what is the best value and why ?  
    in my way 5th run visualization is the best. Because topic is not smilers 
    I can took the LDA no-below=4, no-above=0.7
-   LDA model=num-topics=3, passes=10,eat=0.42 this are vales I taken.
-   The visualization not merged. 
+   LDA model=num-topics=3, passes=10,eat=0.42 this are value I taken.
+   The visualization topics are not merged. 
    ![](https://user-images.githubusercontent.com/78043893/109598616-3925b400-7adf-11eb-93f1-529bf6aa7846.png)
    
 i. What you have learned from the ICP
-   Topic modeling, Hyperparameters, coherence scores, pylda
+   Topic modeling, Hyperparameters, coherence scores, pylda these are topics i learend.
 ii. What the challenge you have faced
     overlapping of bubbles
