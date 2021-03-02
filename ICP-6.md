@@ -95,6 +95,6 @@ Three and four little bit similar topics and 2 and 5 is related topic in this vi
 in this visualization 1st circle is non similar to remaining topics
   <img src="https://user-images.githubusercontent.com/78043893/109589530-12ac4c80-7ad0-11eb-8ed0-c086058d1c03.png" alt="alt text" width="700" height="350">
 d. Video link 
-e. Conclusion 
+e. Conclusion
 i. What you have learned from the ICP
 ii. What the challenge you have faced
