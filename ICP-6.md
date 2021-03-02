@@ -5,7 +5,7 @@ b. Objective
 
 c. Design/ implementation (include screenshots with explanations)
   1nd run:
-Coherence Score:  0.41481064428449604
+  Coherence Score:  0.41481064428449604
 First review is: This kindle is light and easy to use especially at the beach!!!
   <img src="https://user-images.githubusercontent.com/78043893/109588123-de379100-7acd-11eb-9d5f-5d2bed04e6d4.png" alt="alt text" width="700" height="350">
  visualizing topics:
@@ -96,6 +96,9 @@ Three and four little bit similar topics and 2 and 5 is related topic in this vi
 in this visualization 1st circle is non similar to remaining topics
   <img src="https://user-images.githubusercontent.com/78043893/109589530-12ac4c80-7ad0-11eb-8ed0-c086058d1c03.png" alt="alt text" width="700" height="350">
 d. Video link 
+   
 e. Conclusion
 i. What you have learned from the ICP
+   Topic modeling, Hyperparameters, coherence scores, pylda
 ii. What the challenge you have faced
+    overlapping of bubbles
