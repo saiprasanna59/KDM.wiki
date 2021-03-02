@@ -97,7 +97,13 @@ in this visualization 1st circle is non similar to remaining topics
   <img src="https://user-images.githubusercontent.com/78043893/109589530-12ac4c80-7ad0-11eb-8ed0-c086058d1c03.png" alt="alt text" width="700" height="350">
 d. Video link 
    
-e. Conclusion
+e. in your opinion, for each of these 3 hyperparameters what is the best value and why ?  
+   in my way 5th run visualization is the best. Because topic is not smilers 
+   I can took the LDA no-below=4, no-above=0.7
+   LDA model=num-topics=3, passes=10,eat=0.42 this are vales I taken.
+   The visualization not merged. 
+   
+   
 i. What you have learned from the ICP
    Topic modeling, Hyperparameters, coherence scores, pylda
 ii. What the challenge you have faced
