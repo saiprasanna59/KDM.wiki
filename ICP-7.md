@@ -48,7 +48,7 @@ c.** Design/ implementation (include screenshots with explanations)**
 **Ontology:**
 
 
-![](![ontology](https://user-images.githubusercontent.com/78043893/110415885-5b2bb300-8058-11eb-897b-95ecfb19ab98.PNG))
+![](https://user-images.githubusercontent.com/78043893/110415885-5b2bb300-8058-11eb-897b-95ecfb19ab98.PNG)
 
    
 d. Video link 
