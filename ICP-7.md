@@ -30,7 +30,7 @@ c.** Design/ implementation (include screenshots with explanations)**
 
 **Create Data Property**:
 
-![] (https://user-images.githubusercontent.com/78043893/110415444-8235b500-8057-11eb-8846-52ebcd3c5456.PNG)
+![]((https://user-images.githubusercontent.com/78043893/110416521-819e1e00-8059-11eb-825b-f0a6fe407c11.PNG))
 
 **Data types:**
 
