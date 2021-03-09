@@ -25,7 +25,7 @@ c.** Design/ implementation (include screenshots with explanations)**
 
 **Features of Object Properties:**
 
-https://user-images.githubusercontent.com/78043893/110415084-d9875580-8056-11eb-9fb6-8a02948d5338.PNG
+![]((https://user-images.githubusercontent.com/78043893/110416178-d3927400-8058-11eb-8bd6-3a1484e7f4ca.PNG))
 
 
 **Create Data Property**:
