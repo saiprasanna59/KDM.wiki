@@ -25,17 +25,17 @@ c.** Design/ implementation (include screenshots with explanations)**
 
 **Features of Object Properties:**
 
-![]((https://user-images.githubusercontent.com/78043893/110416178-d3927400-8058-11eb-8bd6-3a1484e7f4ca.PNG))
+![](https://user-images.githubusercontent.com/78043893/110416178-d3927400-8058-11eb-8bd6-3a1484e7f4ca.PNG)
 
 
 **Create Data Property**:
 
-![](![data](https://user-images.githubusercontent.com/78043893/110415444-8235b500-8057-11eb-8846-52ebcd3c5456.PNG))
+![] (https://user-images.githubusercontent.com/78043893/110415444-8235b500-8057-11eb-8846-52ebcd3c5456.PNG)
 
 **Data types:**
 
 
-![](![datatypes](https://user-images.githubusercontent.com/78043893/110415605-c5902380-8057-11eb-8119-836464bdd963.PNG))
+![] (https://user-images.githubusercontent.com/78043893/110415605-c5902380-8057-11eb-8119-836464bdd963.PNG)
 
 
 **Annotation Properties:**
