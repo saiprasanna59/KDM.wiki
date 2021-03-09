@@ -8,8 +8,22 @@ b. Objective
    the main objective in this icp create a Data Properties tree, making a Visualization of Ontology.
 
 c. Design/ implementation (include screenshots with explanations)
+
+
+
+Creating family ontology
+
    
 ![](https://user-images.githubusercontent.com/78043893/110412006-22d4a680-8051-11eb-8b06-9c079c34a969.PNG)
+
+
+
+https://user-images.githubusercontent.com/78043893/110414730-1141cd80-8056-11eb-916f-e4c75e065de9.PNG
+
+
+
+
+
    
 d. Video link 
 e. Conclusion 
