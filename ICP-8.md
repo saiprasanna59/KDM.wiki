@@ -21,7 +21,7 @@ c. Design/ implementation (include screenshots with explanations)
 
 ![](https://user-images.githubusercontent.com/78043893/111242047-5de45600-85cc-11eb-927a-e395bf90aebf.PNG)
 
-1[](https://user-images.githubusercontent.com/78043893/111242118-7fddd880-85cc-11eb-8fa3-db7ed72da38c.PNG)
+![](https://user-images.githubusercontent.com/78043893/111242118-7fddd880-85cc-11eb-8fa3-db7ed72da38c.PNG)
 
 
 
