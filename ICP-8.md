@@ -15,7 +15,7 @@ c. Design/ implementation (include screenshots with explanations)
 
 ![](https://user-images.githubusercontent.com/78043893/111241733-b7985080-85cb-11eb-8a2f-6828ed5ce2f6.PNG)
 
-![](https://user-images.githubusercontent.com/78043893/111241827-e9111c00-85cb-11eb-84bb-2e0356b7e441.PNG
+![](https://user-images.githubusercontent.com/78043893/111241827-e9111c00-85cb-11eb-84bb-2e0356b7e441.PNG)
 d. Video link 
 e. Conclusion 
 i. What you have learned from the ICP
