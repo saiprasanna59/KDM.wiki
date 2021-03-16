@@ -61,41 +61,49 @@ Read the three text files.
 
 
 
+**Triplet:3**
+
+
+
 ![](https://user-images.githubusercontent.com/78043893/111242118-7fddd880-85cc-11eb-8fa3-db7ed72da38c.PNG)
 
 
-**Triplet:3**
+**Class:**
 
 ![](https://user-images.githubusercontent.com/78043893/111242314-e95de700-85cc-11eb-9a8c-f3a41787355e.PNG)
 
 
-**Class**:
+**Object:**
 
 ![](https://user-images.githubusercontent.com/78043893/111242428-25914780-85cd-11eb-881c-8ff275554842.PNG)
 
 
-**Object:**
+**HasMeanStack**
+
+
 
 ![](https://user-images.githubusercontent.com/78043893/111242506-4f4a6e80-85cd-11eb-8a3e-fbd2fccbda9e.PNG)
-
-
-
-**HasMeanStack**:
-
-![](https://user-images.githubusercontent.com/78043893/111242594-77d26880-85cd-11eb-97e6-8c1b49d8137a.PNG)
 
 
 
 **HasFullStack:**
 
 
+
+![](https://user-images.githubusercontent.com/78043893/111242594-77d26880-85cd-11eb-97e6-8c1b49d8137a.PNG)
+
+
+
+**HasType**
+
+
 ![](https://user-images.githubusercontent.com/78043893/111242678-a4868000-85cd-11eb-8b1e-64b4e618b764.PNG)
 
-**HasType**:
+**Datatypes:**
 
 ![](https://user-images.githubusercontent.com/78043893/111242777-d566b500-85cd-11eb-9b7d-5d987b705269.PNG)
 
-**Datatypes:**
+**Induvial:**
 
 
 ![](https://user-images.githubusercontent.com/78043893/111242856-faf3be80-85cd-11eb-9f35-2a0125a1ddb6.PNG)
