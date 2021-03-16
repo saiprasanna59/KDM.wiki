@@ -10,7 +10,7 @@ c. Design/ implementation (include screenshots with explanations)
 [output](https://user-images.githubusercontent.com/78043893/111239960-47d49680-85c8-11eb-9d02-97d15aeb43b6.PNG)
 
 
-![tuples_list](https://user-images.githubusercontent.com/78043893/111239961-47d49680-85c8-11eb-9a45-9d8530d823a2.PNG)
+![](![tuples_list](https://user-images.githubusercontent.com/78043893/111239961-47d49680-85c8-11eb-9a45-9d8530d823a2.PNG))
 
 
 
