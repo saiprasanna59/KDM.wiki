@@ -4,7 +4,7 @@ a. Description about the ICP
 b. Objective 
 c. Design/ implementation (include screenshots with explanations)
 
- ![]((https://user-images.githubusercontent.com/78043893/111239958-473c0000-85c8-11eb-9849-10ea4e4591ba.PNG))
+ (https://user-images.githubusercontent.com/78043893/111239958-473c0000-85c8-11eb-9849-10ea4e4591ba.PNG)
 
 
 
