@@ -6,6 +6,9 @@ c. Design/ implementation (include screenshots with explanations)
 ![](![input 1](https://user-images.githubusercontent.com/78043893/111239958-473c0000-85c8-11eb-9849-10ea4e4591ba.PNG))
 
 ![](https://user-images.githubusercontent.com/78043893/111241154-8ec38b80-85ca-11eb-9464-e241fea3e8c1.PNG)
+
+![][tuples_list](https://user-images.githubusercontent.com/78043893/111241386-01cd0200-85cb-11eb-8229-81bf705d19f5.PNG)
+
 d. Video link 
 e. Conclusion 
 i. What you have learned from the ICP
