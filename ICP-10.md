@@ -4,4 +4,51 @@ Run the source code.
 ![](https://user-images.githubusercontent.com/78043893/114472980-f44e6c00-9bb8-11eb-9d81-75352330e6a1.PNG)
 
 
+
+
+
 ![](https://user-images.githubusercontent.com/78043893/114473180-5f983e00-9bb9-11eb-899a-eea4d413fb52.PNG)
+
+
+**Task::2**
+
+**Change the following hyper parameters in the source code and compare your results with the original model:**
+
+
+**a. change the train/test ratio and compare your findings with original train/test split (70/30). Explain why you are observing these changes (if any).**
+
+
+Change 
+
+![](https://user-images.githubusercontent.com/78043893/114473882-b3575700-9bba-11eb-9252-e58b227817e6.PNG)
+
+
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114474001-f0234e00-9bba-11eb-89c8-59ea75576128.PNG)
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114474087-1a750b80-9bbb-11eb-88e9-39a6ebf22f2a.PNG)
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114474186-4c866d80-9bbb-11eb-908b-6f6ce99ad7e7.PNG)
+
+
+![](https://user-images.githubusercontent.com/78043893/114474256-717ae080-9bbb-11eb-80f0-4ab34a94b137.PNG)
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114474325-98391700-9bbb-11eb-8964-f9481930c027.PNG)
+
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114474402-c0c11100-9bbb-11eb-8bc2-3f236d72ad31.PNG)
