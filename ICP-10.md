@@ -52,3 +52,7 @@ Change
 
 
 ![](https://user-images.githubusercontent.com/78043893/114474402-c0c11100-9bbb-11eb-8bc2-3f236d72ad31.PNG)
+
+
+
+b. Change the number of layers in model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.
