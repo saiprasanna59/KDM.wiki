@@ -282,6 +282,8 @@ Decreases the accuracy slight increase in accuracy for increased batch size.
 
 
 
+![](https://user-images.githubusercontent.com/78043893/114624731-c29bda80-9c76-11eb-86d0-36d48fa17d7c.PNG)
+
 
 
 
