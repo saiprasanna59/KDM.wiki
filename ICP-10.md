@@ -29,7 +29,7 @@ Change
 
 ![](https://user-images.githubusercontent.com/78043893/114474001-f0234e00-9bba-11eb-89c8-59ea75576128.PNG)
 
-
+![](https://user-images.githubusercontent.com/78043893/114500043-ee727e00-9bec-11eb-99b6-0f06747fab4f.PNG)
 
 
 ![](https://user-images.githubusercontent.com/78043893/114474087-1a750b80-9bbb-11eb-88e9-39a6ebf22f2a.PNG)
@@ -89,3 +89,25 @@ Change
 
 
 ![](https://user-images.githubusercontent.com/78043893/114479709-ab9daf80-9bc6-11eb-8280-61f3b7a3bce2.PNG)
+
+
+
+
+**c. Change the dropout ratio in the model and compare results with original configuration (drop out =0.5). Explain any observed changes.**
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114500043-ee727e00-9bec-11eb-99b6-0f06747fab4f.PNG)
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114500122-15c94b00-9bed-11eb-88b0-1301a94c65f4.PNG)
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114500202-3396b000-9bed-11eb-8db1-844a5bfafc1d.PNG)
+
+
+
+
