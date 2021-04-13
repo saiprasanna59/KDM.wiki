@@ -55,8 +55,9 @@ Change
 
 
 
-b. Change the number of layers in model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.
+**b. Change the number of layers in model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.**
 
+  **Task::1**
 
 
 ![](https://user-images.githubusercontent.com/78043893/114477180-66c34a00-9bc1-11eb-8ee8-5007ba5ec496.PNG)
