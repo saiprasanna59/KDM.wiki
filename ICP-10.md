@@ -242,9 +242,11 @@ Decreasing sampling size didn't change much for training loss and training accur
 
 
 
-
-
 Task::1
+
+
+Increase in accuracy for increased batch size is decreases. 
+
 
 
 
@@ -259,11 +261,23 @@ Task::1
 Task::2
 
 
+Decreases the accuracy slight increase in accuracy for increased batch size.
+
+
+
+
 ![](https://user-images.githubusercontent.com/78043893/114521858-6c904e00-9c08-11eb-8548-593f4fa0019c.PNG)
 
 
 
+
+
 ![](https://user-images.githubusercontent.com/78043893/114521987-87fb5900-9c08-11eb-8061-e9526975cfd8.PNG)
+
+
+
+**f. Report all the changes into a tabular form for easy comparison. **
+
 
 
 
