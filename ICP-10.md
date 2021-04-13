@@ -114,7 +114,9 @@ There is a increase in accuracy for adding layer.
 
 **Dropping a layer::**
 
-important point is removing the layer make the model easier to overfit as you can see its accuracy is high.
+
+
+important point is removing the layer make the model easier to overfit as you can see its accuracy is slight decrease.
 
 
 
