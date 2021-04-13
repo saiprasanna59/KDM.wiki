@@ -286,7 +286,18 @@ Decreases the accuracy slight increase in accuracy for increased batch size.
 
 
 
+****Video link.****
 
 
+****e. Conclusion ****
 
 
+i. What you have learned from the ICP?
+
+
+I learned in this ICP Sentiment analysis is a natural language processing technique used to determine whether data is positive, negative, or neutral and Also learned how they affect model losses and accuracy.
+
+
+ii.	What the challenge you have faced?
+
+  Tried different machines to get faster model training speeds.
