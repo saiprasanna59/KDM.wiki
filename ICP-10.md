@@ -56,3 +56,17 @@ Change
 
 
 b. Change the number of layers in model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114477180-66c34a00-9bc1-11eb-8ee8-5007ba5ec496.PNG)
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114477249-8c505380-9bc1-11eb-9826-5a36e0406bcf.PNG)
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114477491-e18c6500-9bc1-11eb-9687-8fd0d0a4d023.PNG)
