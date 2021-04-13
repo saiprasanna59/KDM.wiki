@@ -119,7 +119,44 @@ Change
 
 
 
+![](https://user-images.githubusercontent.com/78043893/114503232-950d4d80-9bf2-11eb-90e2-e537e9ce4075.PNG)
 
 
+
+
+![](https://user-images.githubusercontent.com/78043893/114503333-bd954780-9bf2-11eb-8d2e-3b71f2274d92.PNG)
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114503402-df8eca00-9bf2-11eb-8782-84509b174793.PNG)
+
+
+
+
+**d. Reduce the sampling of negative and neutral tweets and train the model again and compare it performance with original model. **
+
+
+
+**Task ::1**
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114506037-dc95d880-9bf6-11eb-8507-9e354d2219ec.PNG)
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114506117-f505f300-9bf6-11eb-8ca3-33615ecda534.PNG)
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114506216-18c93900-9bf7-11eb-8b06-bf9f2ba051fd.PNG)
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114506306-34344400-9bf7-11eb-9c2f-26c0f1045e63.PNG)
 
 
