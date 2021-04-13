@@ -1,5 +1,10 @@
-![](https://user-images.githubusercontent.com/78043893/114517213-bd517800-9c03-11eb-9f28-f7863aad9257.PNG)**Task::1**
-Run the source code.
+a. Run the source code is showing below.
+
+
+![](https://user-images.githubusercontent.com/78043893/114517213-bd517800-9c03-11eb-9f28-f7863aad9257.PNG)
+
+
+
 
 ![](https://user-images.githubusercontent.com/78043893/114472980-f44e6c00-9bb8-11eb-9d81-75352330e6a1.PNG)
 
@@ -12,13 +17,26 @@ Run the source code.
 
 **Task::2**
 
+
+
+
 **Change the following hyper parameters in the source code and compare your results with the original model:**
+
+
 
 
 **a. change the train/test ratio and compare your findings with original train/test split (70/30). Explain why you are observing these changes (if any).**
 
 
-Change 
+
+
+Channing the results
+
+
+ ratio train 80% and test 20%. Also, the model is fitting more closely to data which is reflected in vala ccuracy.
+
+
+
 
 ![](https://user-images.githubusercontent.com/78043893/114473882-b3575700-9bba-11eb-9252-e58b227817e6.PNG)
 
@@ -29,7 +47,12 @@ Change
 
 ![](https://user-images.githubusercontent.com/78043893/114474001-f0234e00-9bba-11eb-89c8-59ea75576128.PNG)
 
+
+
+
 ![](https://user-images.githubusercontent.com/78043893/114500043-ee727e00-9bec-11eb-99b6-0f06747fab4f.PNG)
+
+
 
 
 ![](https://user-images.githubusercontent.com/78043893/114474087-1a750b80-9bbb-11eb-88e9-39a6ebf22f2a.PNG)
@@ -38,6 +61,8 @@ Change
 
 
 ![](https://user-images.githubusercontent.com/78043893/114474186-4c866d80-9bbb-11eb-908b-6f6ce99ad7e7.PNG)
+
+
 
 
 ![](https://user-images.githubusercontent.com/78043893/114474256-717ae080-9bbb-11eb-80f0-4ab34a94b137.PNG)
@@ -52,6 +77,7 @@ Change
 
 
 ![](https://user-images.githubusercontent.com/78043893/114474402-c0c11100-9bbb-11eb-8bc2-3f236d72ad31.PNG)
+
 
 
 
