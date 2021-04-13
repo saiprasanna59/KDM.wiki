@@ -188,6 +188,10 @@ There is not much difference when we changed decreased dropout from 0.5 to 0.2, 
 **Task ::1**
 
 
+Decreasing sampling size didn't change much for training loss and training accuracy but test_loss doubled and test accuracy decreased to 0.9008 compared to the original model with a test accuracy of 0.9500.
+
+
+
 
 ![](https://user-images.githubusercontent.com/78043893/114506037-dc95d880-9bf6-11eb-8507-9e354d2219ec.PNG)
 
@@ -233,6 +237,10 @@ There is not much difference when we changed decreased dropout from 0.5 to 0.2, 
 
 
 **e. Change the batch size and report the difference in model performance if any. **
+
+
+
+
 
 
 
