@@ -58,6 +58,8 @@ Change
 **b. Change the number of layers in model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.**
 
   **Task::1**
+ 
+**Adding layer **
 
 
 ![](https://user-images.githubusercontent.com/78043893/114477180-66c34a00-9bc1-11eb-8ee8-5007ba5ec496.PNG)
@@ -71,3 +73,19 @@ Change
 
 
 ![](https://user-images.githubusercontent.com/78043893/114477491-e18c6500-9bc1-11eb-9687-8fd0d0a4d023.PNG)
+
+
+
+**Dropping a layer::**
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114479515-4fd32680-9bc6-11eb-93f3-e146d184ab54.PNG)
+
+
+
+![]((https://user-images.githubusercontent.com/78043893/114479633-83ae4c00-9bc6-11eb-88d7-e32e21269a10.PNG)
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114479709-ab9daf80-9bc6-11eb-8280-61f3b7a3bce2.PNG)
