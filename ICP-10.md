@@ -288,6 +288,7 @@ Decreases the accuracy slight increase in accuracy for increased batch size.
 
 ****Video link.****
 
+https://drive.google.com/drive/folders/1qtx6Gq-0X6ljP5gY47JH9KfsR5DszTAi
 
 ****e. Conclusion ****
 
