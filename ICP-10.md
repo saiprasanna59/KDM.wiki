@@ -164,6 +164,33 @@ Change
 **Task::2**
 
 
+![](https://user-images.githubusercontent.com/78043893/114511707-e111bf80-9bfd-11eb-9288-a1c18ef005c8.PNG)
+
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114511922-21713d80-9bfe-11eb-94b4-4c8f3334fea5.PNG)
+
+
+
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/114511922-21713d80-9bfe-11eb-94b4-4c8f3334fea5.PNG)
+
+
+
+
+
+
+**e. Change the batch size and report the difference in model performance if any. **
+
+
+
+Task::1
+
 
 
 
