@@ -94,10 +94,15 @@ Change
 
 
 **c. Change the dropout ratio in the model and compare results with original configuration (drop out =0.5). Explain any observed changes.**
+ 
+
+**Task-::1**
+
 
 
 
 ![](https://user-images.githubusercontent.com/78043893/114500043-ee727e00-9bec-11eb-99b6-0f06747fab4f.PNG)
+
 
 
 
@@ -107,6 +112,13 @@ Change
 
 
 ![](https://user-images.githubusercontent.com/78043893/114500202-3396b000-9bed-11eb-8db1-844a5bfafc1d.PNG)
+
+
+
+**Task::2**
+
+
+
 
 
 
