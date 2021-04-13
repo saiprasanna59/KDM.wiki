@@ -33,7 +33,7 @@ a. Run the source code is showing below.
 Channing the results
 
 
- ratio train 80% and test 20%. Also, the model is fitting more closely to data which is reflected in vala ccuracy.
+ ratio train 80% and test 20%. Also, the model is fitting more closely to data which is reflected in val accuracy, the model is fitting more closely to data which is reflected in val_accuracy.
 
 
 
@@ -51,6 +51,11 @@ Channing the results
 
 
 ![](https://user-images.githubusercontent.com/78043893/114500043-ee727e00-9bec-11eb-99b6-0f06747fab4f.PNG)
+
+
+
+And also train 60% and 40% less accuracy.
+
 
 
 
@@ -88,6 +93,9 @@ Channing the results
 **Adding layer **
 
 
+There is a increase in accuracy for adding layer.
+
+
 ![](https://user-images.githubusercontent.com/78043893/114477180-66c34a00-9bc1-11eb-8ee8-5007ba5ec496.PNG)
 
 
@@ -102,7 +110,13 @@ Channing the results
 
 
 
+
+
 **Dropping a layer::**
+
+important point is removing the layer make the model easier to overfit as you can see its accuracy is high.
+
+
 
 
 
