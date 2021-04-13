@@ -138,7 +138,12 @@ important point is removing the layer make the model easier to overfit as you ca
 **c. Change the dropout ratio in the model and compare results with original configuration (drop out =0.5). Explain any observed changes.**
  
 
+
 **Task-::1**
+
+
+There is not much difference when we changed decreased dropout from 0.5 to 0.2, but  increased the dropout to 0.8 training losses increased .
+
 
 
 
