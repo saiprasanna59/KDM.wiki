@@ -78,7 +78,7 @@ CIFAR 100 is divided into five training batches and one test batch, each with 10
 ![](https://user-images.githubusercontent.com/78043893/115302327-f0c26400-a127-11eb-956a-7f8e17576c19.PNG)
 
 
-modified CNN model filter_size to 5 and pool_size to 3 for better results.
+modified CNN model filter size to 5 and pool size to 3 for better results.
 
 
 ![](https://user-images.githubusercontent.com/78043893/115302471-15b6d700-a128-11eb-8c1e-47aad47f0967.PNG)
@@ -101,6 +101,25 @@ modified CNN model filter_size to 5 and pool_size to 3 for better results.
 
 ![](https://user-images.githubusercontent.com/78043893/115311454-4c471e80-a135-11eb-9510-d9f0fa29c357.PNG)
 
+
+
+
+**Video link **
+
+
+
+**Conclusion **
+
+i. What you have learned from the ICP
+
+
+I Learned in this ICP about the conduct of various hyperparameters for the Auto Encoders model and furthermore figured out what they mean for model misfortunes and exactness. An extraordinary method to utilize profound figuring out how to arrange pictures is to assemble a convolutional neural organization . The Keras library in Python makes it pretty easy to assemble a CNN.
+
+
+ii. What the challenge you have faced.
+
+
+On the off chance that we are Predicting 20 Images, Corresponding marks are not coordinating with the forecast naming.
 
 
 
