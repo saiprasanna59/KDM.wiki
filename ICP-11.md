@@ -33,7 +33,6 @@ Accuracy is
 ![](https://user-images.githubusercontent.com/78043893/115302327-f0c26400-a127-11eb-956a-7f8e17576c19.PNG)
 
 
-![](https://user-images.githubusercontent.com/78043893/115302348-f5871800-a127-11eb-8ff6-20d0849c4787.PNG)
 
 
 ![](https://user-images.githubusercontent.com/78043893/115302362-f91a9f00-a127-11eb-98bd-1709f37cae23.PNG)
