@@ -64,6 +64,25 @@ Accuracy is
 
 
 
+### b)Describe the Data set
+
+CIFAR 100 is a dataset of 50,000 32x32 color training images and 10,000 test images, labeled over 100 fine-grained classes that are grouped into 20 coarse-grained classes, CIFAR-100 are labeled subsets of the 80 million tiny images dataset. They were collected by Alex Krizhevsky, Vinod Nair, and Geoffrey Hinton. 
+
+CIFAR 100 is divided into five training batches and one test batch, each with 10000 images. The test batch contains exactly 1000 randomly-selected images from each class. The training batches contain the remaining images in random order, but some training batches may contain more images from one class than another. Between them, the training batches contain exactly 5000 images from each class.
+
+
+
+### c)Hyper parameters that you have used 
+
+
+
+
+
+
+
+
+
+
 
 
 
