@@ -27,5 +27,38 @@ Accuracy is
 
 
 
+![](https://user-images.githubusercontent.com/78043893/115302319-edc77380-a127-11eb-9aca-2b1ba1069c1e.PNG)
+
+
+![](https://user-images.githubusercontent.com/78043893/115302327-f0c26400-a127-11eb-956a-7f8e17576c19.PNG)
+
+
+![](https://user-images.githubusercontent.com/78043893/115302348-f5871800-a127-11eb-8ff6-20d0849c4787.PNG)
+
+
+![](https://user-images.githubusercontent.com/78043893/115302362-f91a9f00-a127-11eb-98bd-1709f37cae23.PNG)
+
+
+![](https://user-images.githubusercontent.com/78043893/115302379-fe77e980-a127-11eb-9f4f-85ef76e3e10b.PNG)
+
+
+
+![](https://user-images.githubusercontent.com/78043893/115302397-02a40700-a128-11eb-9c8f-7cfdd69ec969.PNG)
+
+
+![](https://user-images.githubusercontent.com/78043893/115302414-0899e800-a128-11eb-8afe-2d03e1a6817b.PNG)
+
+
+![](https://user-images.githubusercontent.com/78043893/115302429-0cc60580-a128-11eb-8fa9-d74961017ae3.PNG)
+
+
+![](https://user-images.githubusercontent.com/78043893/115302452-12235000-a128-11eb-97c4-ec69d4f1fc2c.PNG)
+
+
+![](https://user-images.githubusercontent.com/78043893/115302471-15b6d700-a128-11eb-8c1e-47aad47f0967.PNG)
+
+
+
+
 
 
