@@ -13,17 +13,17 @@
 
 In this ICP used CIFAR100 dataset, run it on a different data set and reported.
 
+
+
 ### a)accuracy  model
 
 
-
-https://user-images.githubusercontent.com/78043893/115302291-e43e0b80-a127-11eb-91ba-f800b8926a1c.PNG
-
-
-
-
-
 Accuracy is
+
+
+
+
+![](https://user-images.githubusercontent.com/78043893/115302291-e43e0b80-a127-11eb-91ba-f800b8926a1c.PNG)
 
 
 
