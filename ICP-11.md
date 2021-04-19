@@ -38,8 +38,6 @@ Accuracy is
 ![](https://user-images.githubusercontent.com/78043893/115302362-f91a9f00-a127-11eb-98bd-1709f37cae23.PNG)
 
 
-![](https://user-images.githubusercontent.com/78043893/115302379-fe77e980-a127-11eb-9f4f-85ef76e3e10b.PNG)
-
 
 
 ![](https://user-images.githubusercontent.com/78043893/115302397-02a40700-a128-11eb-9c8f-7cfdd69ec969.PNG)
@@ -83,6 +81,19 @@ CIFAR 100 is divided into five training batches and one test batch, each with 10
 
 
 ![](https://user-images.githubusercontent.com/78043893/115302319-edc77380-a127-11eb-9aca-2b1ba1069c1e.PNG)
+
+
+![](https://user-images.githubusercontent.com/78043893/115302471-15b6d700-a128-11eb-8c1e-47aad47f0967.PNG)
+
+
+### d) observation that you have made
+
+
+![](https://user-images.githubusercontent.com/78043893/115311105-ae535400-a134-11eb-8f84-934a17912c55.PNG)
+
+
+
+![](https://user-images.githubusercontent.com/78043893/115311179-d5aa2100-a134-11eb-9fb2-b51553c37b16.PNG)
 
 
 
