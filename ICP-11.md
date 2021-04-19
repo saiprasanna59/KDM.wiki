@@ -10,3 +10,15 @@
 
 
 ## Introduction:
+
+In this ICP used CIFAR100 dataset, run it on a different data set and reported.
+
+### a)accuracy  model
+
+
+Accuracy is
+
+
+
+
+
