@@ -49,6 +49,11 @@ Accuracy is
 ![](https://user-images.githubusercontent.com/78043893/115302414-0899e800-a128-11eb-8afe-2d03e1a6817b.PNG)
 
 
+
+ Accuracy of the model is comparatively less when we use the cifar100 data set.
+
+
+
 ![](https://user-images.githubusercontent.com/78043893/115302429-0cc60580-a128-11eb-8fa9-d74961017ae3.PNG)
 
 
