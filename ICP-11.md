@@ -82,7 +82,7 @@ CIFAR 100 is divided into five training batches and one test batch, each with 10
 ![](https://user-images.githubusercontent.com/78043893/115302471-15b6d700-a128-11eb-8c1e-47aad47f0967.PNG)
 
 
-![]((https://user-images.githubusercontent.com/78043893/115302319-edc77380-a127-11eb-9aca-2b1ba1069c1e.PNG)
+![](https://user-images.githubusercontent.com/78043893/115302319-edc77380-a127-11eb-9aca-2b1ba1069c1e.PNG)
 
 
 
