@@ -107,6 +107,9 @@ modified CNN model filter size to 5 and pool size to 3 for better results.
 **Video link **
 
 
+https://drive.google.com/drive/u/0/folders/1qtx6Gq-0X6ljP5gY47JH9KfsR5DszTAi
+
+
 
 **Conclusion **
 
