@@ -68,4 +68,20 @@ prices.csv: crude, as-is day by day costs. The greater part of information range
 
 
 
+ **Video link **
+
+
+
+
+What you have learned from the ICP
+
+
+I learned in this icp LSTMs are an intricate space of profound. It tends to be difficult to get your hands around what LSTMs are, and how terms like bidirectional and arrangement to-grouping identify with the field.
+
+real anticipated outcome is that the anticipated outcome is basically the same as the few information. Utilizing LSTM simply rehash the moving of a few information previously.
+
+
+
+
+
 
