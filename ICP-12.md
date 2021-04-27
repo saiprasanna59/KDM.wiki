@@ -68,7 +68,18 @@ prices.csv: crude, as-is day by day costs. The greater part of information range
 
 
 
+
+
+
  **Video link **
+
+
+
+
+
+https://drive.google.com/file/d/1CgteHkYv-Ce9IJBSXosDi3FSK99lZFi6/view?usp=sharing
+
+
 
 
 
